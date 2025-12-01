@@ -26,7 +26,7 @@ policy.policyUrl | Policy URL | uri | 1..1 | URL of the policy.
 policy.policyType | Policy type | enum | 1..1 | Type of the policy.
 license | License support | handle reference | 0..n | Licenses supported by the repository.
 software | Software | string | 0..n | Software used in the repository.
-repoGit | Git platforms | uri | 0..n | Repository or organization page on Git or another platform.
+repoGit | Git platforms | uri | 0..n | Repository or organization page on GitHub or similar platform.
 versioning | Versioning support | boolean | 0..1 | Whether the repository supports versioning of files and metadata.
 pidType | Persistent identifier types | uri | 0..n | Wikidata URIs of PID types used in the repository.
 doiPrefix | DOI prefixes | string | 0..n | DOI prefixes used by the repository.
@@ -50,13 +50,13 @@ controlledVocabulary | Controlled vocabularies | handle reference | 0..n | Contr
 datasetMaxSize | Dataset size limit | number | 0..1 | Maximum possible dataset size (GB).
 sensitiveData | Support for sensitive data | boolean | 0..1 | Whether the repository supports sensitive data deposit.
 datasetType | Supported dataset types | enum | 0..n | Types of datasets supported.
-uiLanguage | UI languages | enum | 0..n | Languages supported by the repository interface.
+uiLanguage | UI languages | enum | 0..n | Languages supported by the repository UI.
 fip | FAIR Implementation Profiles | handle reference | 0..n | FAIR Implementation Profiles linked to the repository.
 relatedRegistry | Registry record | object | 0..n | Information about registration in external registries.
 relatedRegistry.relatedRegistryUrl | Registry record URL | uri | 1..1 | URL of the registry entry.
 relatedRegistry.relatedRegistryName | Registry name | enum | 1..1 | Name of the registry (re3data, FAIRsharing, etc.).
-indexedIn | Indexed in aggregator | object | 0..n | Indexation in aggregators.
-indexedIn.indexedInUrl | Aggregator URL | uri | 1..1 | URL of repository records in the aggregator.
+indexedIn | Indexed in aggregator | object | 0..n | Information on whether the repository is indexed in an aggregator.
+indexedIn.indexedInUrl | Aggregator URL | uri | 1..1 | URL address that points to the repository records indexed in the aggragator. Example: https://explore.openaire.eu/search/dataprovider?datasourceId=opendoar____::01894d6f048493d2cacde3c579c315a3.
 indexedIn.indexedInName | Aggregator name | enum | 1..1 | Aggregator name (NMA, OpenAIRE).
 remarks | Remarks | string  | 0..1 | Additional remarks not captured elsewhere.
 
