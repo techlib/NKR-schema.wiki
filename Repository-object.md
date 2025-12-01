@@ -5,22 +5,22 @@ repositoryName | Repository name | string | 1..1 | Official repository name (usu
 additionalName | Alternative repository names | string | 0..n | Alternative repository name or acronym of the official name.
 descriptionCz | Description in Czech | string  | 0..1 | Repository description in Czech.
 descriptionEn | Description in English | string  | 0..1 | Repository description in English.
-type | Repository type | enum | 0..1 | Repository type according to its content and purpose.
-status | Repository status | enum | 0..1 | Repository development or production status.
+type | Repository type | enum | 0..1 | Repository type according to its content and purpose (institutional, disciplinary, generic).
+status | Repository status | enum | 0..1 | Repository development or production status (development, test, production, decomissioned, offline).
 startProduction | Start of production phase | date | 0..1 | Date when the repository enters (or will enter) production.
-endProduction | End of production phase | date | 0..1 | Date when the repository moves to decommissioned phase.
+endProduction | End of production phase | date | 0..1 | Date when the repository moves (or will move) to decommissioned phase.
 subject | Subject classification | enum | 0..n | Field(s) of repository content according to the Frascati Manual.
 keywordCz | Keywords in Czech | string | 0..n | Freely formed Czech keywords describing the repository.
 keywordEn | Keywords in English | string | 0..n | Freely formed English keywords describing the repository.
 mainUrl | Main repository URL | uri | 0..1 | URL of the repository home page.
-mainContact | Main contact | email | 0..n | Contact for end-users (typically a generic email).
+mainContact | Main contact | email | 0..n | Contact for end-users (e.g. a generic email.).
 person | Persons | object | 0..n | Persons associated with the repository.
 person.personName | Name | string | 1..1 | Person’s name.
 person.personEmail | Email | email | 1..1 | Email of the person.
 person.personRole | Role | enum | 1..1 | Role of the person (curator, administrator, guarantor).
-organization | Organizations | object | 0..n | Organizations responsible for repository management.
+organization | Organizations | object | 0..n | Organization(s) responsible for the repository management or specific part of the repository management (could be large research infrastructure or consortium).
 organization.organizationId | Organization | handle reference | 1..1 | Identifier of the Organization object.
-organization.organizationRole | Role | enum | 1..1 | Role of the organization.
+organization.organizationRole | Role | enum | 1..1 | Role of the organization (funding, general, main, sponsoring, technical, user support, project guarantor)
 policy | Repository policies | object | 0..n | Repository policies.
 policy.policyUrl | Policy URL | uri | 1..1 | URL of the policy.
 policy.policyType | Policy type | enum | 1..1 | Type of the policy.
