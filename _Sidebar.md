@@ -1,4 +1,4 @@
-- [[Home|Home]]
+- [[National Catalogue of Repositories|National Catalogue of Repositories]]
 - [[Metadata model for NKR|Metadata model for NKR]]
   - [[Overview|Overview]]
   - [[Repository object|Repository object]]
