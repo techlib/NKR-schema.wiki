@@ -15,12 +15,12 @@ keywordEn | Keywords in English | string | 0..n | Freely formed English keywords
 mainUrl | Main repository URL | uri | 0..1 | URL of the repository home page.
 mainContact | Main contact | email | 0..n | Contact for end-users (e.g. a generic email.).
 person | Persons | object | 0..n | Persons associated with the repository.
-person.personName | Name | string | 1..1 | Person’s name.
-person.personEmail | Email | email | 1..1 | Email of the person.
-person.personRole | Role | enum | 1..1 | Role of the person (curator, administrator, guarantor).
+person.personName | Person name | string | 1..1 | Person’s name.
+person.personEmail | Person email | email | 1..1 | Email of the person.
+person.personRole | Person role | enum | 1..1 | Role of the person (curator, administrator, guarantor).
 organization | Organizations | object | 0..n | Organization(s) responsible for the repository management or specific part of the repository management (could be large research infrastructure or consortium).
-organization.organizationId | Organization | handle reference | 1..1 | Identifier of the Organization object.
-organization.organizationRole | Role | enum | 1..1 | Role of the organization (funding, general, main, sponsoring, technical, user support, project guarantor)
+organization.organizationId | Organization Id | handle reference | 1..1 | Identifier of the Organization object.
+organization.organizationRole | Organization role | enum | 1..1 | Role of the organization (funding, general, main, sponsoring, technical, user support, project guarantor)
 policy | Repository policies | object | 0..n | Repository policies.
 policy.policyUrl | Policy URL | uri | 1..1 | URL of the policy.
 policy.policyType | Policy type | enum | 1..1 | Type of the policy.
@@ -35,14 +35,14 @@ pidPerson | Supported PIDs for persons | enum | 0..n | Types of persistent ident
 relatedPublication | Support for related publications | boolean | 0..1 | Whether the repository supports linking datasets to related resources.
 certificate | Repository certification | enum | 0..n | Certifications obtained by the repository.
 metadataStandard | Metadata standards | object | 0..n | Metadata standards used in the repository.
-metadataStandard.metadataStandardId | Metadata standard | handle reference | 1..1 | Identifier of the metadata standard.
-metadataStandard.metadataStandardUsage | Usage | enum | 1..1 | How the metadata standard is used.
+metadataStandard.metadataStandardId | Metadata standard Id | handle reference | 1..1 | Identifier of the metadata standard.
+metadataStandard.metadataStandardUsage | Metadata standard usage | enum | 1..1 | How the metadata standard is used.
 restApi | REST API | object | 0..n | Information about repository REST API.
-restApi.restApiEndpoint | Endpoint | uri | 1..1 | REST API endpoint URL.
-restApi.restApiSpecification | Specification | uri | 1..1 | API documentation or OpenAPI specification.
+restApi.restApiEndpoint | REST API endpoint | uri | 1..1 | REST API endpoint URL.
+restApi.restApiSpecification | REST API specification | uri | 1..1 | API documentation or OpenAPI specification.
 sparqlApi | SPARQL API | object | 0..n | Information about repository SPARQL API.
-sparqlApi.sparqlApiEndpoint | Endpoint | uri | 1..1 | SPARQL endpoint URL.
-sparqlApi.sparqlApiSpecification | Specification | uri | 1..1 | SPARQL API documentation.
+sparqlApi.sparqlApiEndpoint | SPARQL API endpoint | uri | 1..1 | SPARQL endpoint URL.
+sparqlApi.sparqlApiSpecification | SPARQL API specification | uri | 1..1 | SPARQL API documentation.
 oaipmhEndpoint | OAI-PMH endpoint | uri | 0..1 | OAI-PMH endpoint of the repository.
 documentationTech | Technical documentation | uri | 0..n | Technical documentation URLs.
 documentationUser | User documentation | uri | 0..n | User documentation URLs.
@@ -52,14 +52,11 @@ sensitiveData | Support for sensitive data | boolean | 0..1 | Whether the reposi
 datasetType | Supported dataset types | enum | 0..n | Types of datasets supported.
 uiLanguage | UI languages | enum | 0..n | Languages supported by the repository UI.
 fip | FAIR Implementation Profiles | handle reference | 0..n | FAIR Implementation Profiles linked to the repository.
-relatedRegistry | Registry record | object | 0..n | Information about registration in external registries.
-relatedRegistry.relatedRegistryUrl | Registry record URL | uri | 1..1 | URL of the registry entry.
-relatedRegistry.relatedRegistryName | Registry name | enum | 1..1 | Name of the registry (re3data, FAIRsharing, etc.).
+relatedRegistry | External registry record | object | 0..n | Information about registration in external registries.
+relatedRegistry.relatedRegistryUrl | External registry record URL | uri | 1..1 | URL of the registry entry.
+relatedRegistry.relatedRegistryName | External registry name | enum | 1..1 | Name of the registry (re3data, FAIRsharing, etc.).
 indexedIn | Indexed in aggregator | object | 0..n | Information on whether the repository is indexed in an aggregator.
 indexedIn.indexedInUrl | Aggregator URL | uri | 1..1 | URL address that points to the repository records indexed in the aggragator. Example: https://explore.openaire.eu/search/dataprovider?datasourceId=opendoar____::01894d6f048493d2cacde3c579c315a3.
 indexedIn.indexedInName | Aggregator name | enum | 1..1 | Aggregator name (NMA, OpenAIRE).
 remarks | Remarks | string  | 0..1 | Additional remarks not captured elsewhere.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
