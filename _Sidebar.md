@@ -1,3 +1,1 @@
 - [[Home|Home]]
-- [[Metadata model for NKR|Metadata model for NKR]]
-  - [[Repository object|Repository object]]
